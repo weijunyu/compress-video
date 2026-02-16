@@ -1,6 +1,6 @@
 A macOS Finder Quick Action that compresses video files using ffmpeg.
 
-Right-click any video file in Finder → **Quick Actions → Compress Video**.
+Right-click any video file in Finder → **Quick Actions → Compress Video**. You may be prompted to allow ffmpeg access to your folder.
 
 ### What it does
 
